@@ -1,0 +1,142 @@
+.trending-page {
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+.trending-page.light {
+  background: #f9f9f9;
+}
+.trending-page.dark {
+  background: #0f0f0f;
+}
+
+.page-body {
+  display: flex;
+}
+.page-content {
+  flex: 1;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 32px;
+  background: #f1f5f9;
+  margin-bottom: 0;
+}
+.page-header.dark {
+  background: #383838;
+}
+.page-header-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+.page-title {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.trending-list {
+  list-style-type: none;
+  margin: 0;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.trending-item {
+  flex: 1;
+}
+.video-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  gap: 16px;
+}
+.trending-thumbnail {
+  width: 240px;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.trending-text {
+  flex: 1;
+}
+.video-title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  line-height: 1.4;
+  color: #212121;
+}
+.video-title.dark {
+  color: #f9f9f9;
+}
+.channel-name {
+  font-size: 13px;
+  color: #616e7c;
+  margin-bottom: 4px;
+}
+.channel-name.dark {
+  color: #94a3b8;
+}
+.video-stats {
+  font-size: 12px;
+  color: #7e858e;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.dot {
+  margin: 0 2px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+.failure-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  text-align: center;
+  min-height: 400px;
+}
+.failure-img {
+  width: 280px;
+  margin-bottom: 24px;
+}
+.failure-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.failure-desc {
+  font-size: 14px;
+  color: #7e858e;
+  margin-bottom: 20px;
+  max-width: 340px;
+  line-height: 1.6;
+}
+.retry-btn {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+}

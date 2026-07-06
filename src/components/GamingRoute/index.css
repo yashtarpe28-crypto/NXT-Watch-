@@ -1,0 +1,107 @@
+.gaming-page {
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+.gaming-page.light {
+  background: #f9f9f9;
+}
+.gaming-page.dark {
+  background: #0f0f0f;
+}
+.page-body {
+  display: flex;
+}
+.page-content {
+  flex: 1;
+}
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 32px;
+  background: #f1f5f9;
+}
+.page-header.dark {
+  background: #383838;
+}
+.page-header-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+.page-title {
+  font-size: 22px;
+  font-weight: 700;
+}
+.gaming-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 24px 32px;
+  list-style-type: none;
+  margin: 0;
+}
+.gaming-item {
+}
+.gaming-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.gaming-thumbnail {
+  width: 100%;
+  border-radius: 8px;
+}
+.gaming-title {
+  font-size: 13px;
+  font-weight: 500;
+  margin: 8px 0 4px;
+}
+.gaming-views {
+  font-size: 12px;
+  color: #7e858e;
+}
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+.failure-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  text-align: center;
+}
+.failure-img {
+  width: 280px;
+  margin-bottom: 24px;
+}
+.failure-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.failure-desc {
+  font-size: 14px;
+  color: #7e858e;
+  margin-bottom: 20px;
+}
+.retry-btn {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+}

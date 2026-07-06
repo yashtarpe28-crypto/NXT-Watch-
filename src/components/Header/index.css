@@ -1,0 +1,92 @@
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  height: 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.header-nav.light {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+.header-nav.dark {
+  background: #212121;
+  border-bottom: 1px solid #383838;
+}
+.header-logo {
+  height: 28px;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.profile-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+.theme-icon {
+  width: 24px;
+  height: 24px;
+}
+.logout-btn {
+  border: 1.5px solid #3b82f6;
+  color: #3b82f6;
+  background: transparent;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+}
+.logout-btn:hover {
+  background: #3b82f6;
+  color: #fff;
+}
+.popup-content {
+  padding: 32px 24px;
+  text-align: center;
+}
+.popup-text {
+  font-size: 16px;
+  color: #1e293b;
+  margin-bottom: 24px;
+  font-family: 'Roboto', sans-serif;
+}
+.popup-btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+.cancel-btn {
+  border: 1.5px solid #94a3b8;
+  color: #475569;
+  background: transparent;
+  padding: 8px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.confirm-btn {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
